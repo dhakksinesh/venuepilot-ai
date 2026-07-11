@@ -242,8 +242,8 @@ Before you begin, make sure you have the following:
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/dhakksinesh/eventnav-ai.git
-   cd eventnav-ai
+   git clone https://github.com/dhakksinesh/venuepilot-ai.git
+   cd venuepilot-ai
    ```
 
 2. **Install dependencies:**
